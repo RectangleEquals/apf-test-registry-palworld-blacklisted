@@ -1,0 +1,9 @@
+{
+  "mod_id": "archipelago.palworld.blacklisted",
+  "name": "Blacklisted Test Mod",
+  "version": "1.0.0",
+  "description": "This mod's registry is on the blacklist. APF Manager should reject the URL and show an inline warning.",
+  "depends": [],
+  "incompatible": [],
+  "capabilities": {}
+}
